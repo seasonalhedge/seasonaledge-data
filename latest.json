@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T17:20:09.200408Z",
+  "timestamp": "2026-12-01T01:06:33.325507Z",
   "date": "2026-11-30",
   "spx_last": 7297.49,
   "gamma": {
@@ -81,22 +81,22 @@
     "definition": "Upcoming economic events that could spike volatility; which direction has the IV edge.",
     "events": [
       {
+        "call_iv": 28.39,
         "date": "2026-12-01",
         "event": "ISM Manufacturing PMI",
-        "impact": "high",
-        "call_iv": 28.39,
-        "put_iv": 27.75,
         "expected_move_pct": 2.07,
-        "iv_skew": "calls_favored"
+        "impact": "high",
+        "iv_skew": "calls_favored",
+        "put_iv": 27.75
       },
       {
+        "call_iv": 28.39,
         "date": "2026-12-01",
         "event": "JOLTs Job Openings",
-        "impact": "high",
-        "call_iv": 28.39,
-        "put_iv": 27.75,
         "expected_move_pct": 2.07,
-        "iv_skew": "calls_favored"
+        "impact": "high",
+        "iv_skew": "calls_favored",
+        "put_iv": 27.75
       }
     ]
   },
@@ -227,7 +227,7 @@
         "value": "short",
         "source": "pixel_level_sign",
         "pixel_level": -38.3,
-        "previous_extraction": "neutral",
+        "previous_extraction": "short",
         "resolved_disagreement": false
       },
       "positioning_pulse.vts_level": {
@@ -368,7 +368,7 @@
       "value": "short",
       "source": "pixel_level_sign",
       "pixel_level": -38.3,
-      "previous_extraction": "neutral",
+      "previous_extraction": "short",
       "resolved_disagreement": false
     },
     "positioning_pulse.vts_level": {
@@ -419,14 +419,14 @@
     "rule": "every input = prior NYSE session close of the report date",
     "report_date": "2026-11-30",
     "expected_session": "2026-11-27",
-    "evaluated_at_et": "2026-11-30 12:20:09",
+    "evaluated_at_et": "2026-11-30 20:06:33",
     "allow_lag_requested": [],
     "waivers": [],
     "status": "OK",
     "summary": {
-      "PASS": 13,
+      "PASS": 15,
       "INFO": 1,
-      "FLAG": 4,
+      "FLAG": 2,
       "DEFERRED": 1
     },
     "season_source": {
@@ -455,26 +455,26 @@
       "ok": true,
       "path": "/Users/eg/seasonaledge/shadow3_weekly.json",
       "schema": "se.command_os.v2.shadow.weekly",
-      "file_sha256": "83ac5ed9e3c77c54566b855e8481c1d27ddffce08ef84919743a264bc1cd3d0d",
-      "payload_sha256": "5bd433d7deee3a42d70806e703daf9b48e7764a1e4e41a5f9e10f9734c00ce58",
+      "file_sha256": "1af986ab61fafd4d7ddce2f6d1c5d80cc4be88e58efed491ee1efa3519d9dbd2",
+      "payload_sha256": "0a3e0aa83d97d64d6704c7d1cbe14bcf1923514186676a6dc936afee58bf5e8e",
       "bar_close_date": "2026-11-20",
-      "valid_through": "2026-11-28",
-      "valid_through_source": "bar_close_date+8d",
+      "valid_through": "2026-11-27",
+      "valid_through_source": "following_week_last_session",
       "valid_through_file": null,
       "composite": 13,
       "mkt_implied_season": "WINTER",
       "posture": "DEFENSIVE",
       "script_version": "command_os_vnext_SHADOW_v2.3",
-      "status": "PASS",
-      "stale_reason": null
+      "status": "FLAG",
+      "stale_reason": "past valid_through 2026-11-27 (report_date 2026-11-30)"
     },
     "public_core4": {
       "ok": true,
       "url": "https://seasonalhedge.github.io/seasonaledge-data/core4/latest.json",
       "schema": "se.core4_public.v3",
-      "report_date": "2026-11-27",
-      "session_date": "2026-11-25",
-      "as_of": "2026-11-27T20:41:51Z",
+      "report_date": "2026-11-30",
+      "session_date": "2026-11-27",
+      "as_of": "2026-11-30T17:20:18Z",
       "weather": {
         "word": "Severe",
         "score": 13,
@@ -621,36 +621,36 @@
         "source": "shadow3_weekly.json",
         "expected": "2026-11-27",
         "actual": "2026-11-20",
-        "status": "PASS",
+        "status": "FLAG",
         "scoring": false,
-        "note": "schema=se.command_os.v2.shadow.weekly; script_version='command_os_vnext_SHADOW_v2.3'; WINTER / DEFENSIVE (composite 13); bar 2026-11-20 valid_through 2026-11-28 (bar_close_date+8d); payload_sha256=5bd433d7deee; file_sha256=83ac5ed9e3c7"
+        "note": "schema=se.command_os.v2.shadow.weekly; script_version='command_os_vnext_SHADOW_v2.3'; WINTER / DEFENSIVE (composite 13); bar 2026-11-20 valid_through 2026-11-27 (following_week_last_session); payload_sha256=0a3e0aa83d97; file_sha256=1af986ab61fa; past valid_through 2026-11-27 (report_date 2026-11-30)"
       },
       {
         "input": "weather",
         "source": "core4/latest.json (public)",
         "expected": "2026-11-30",
-        "actual": "2026-11-27",
-        "status": "FLAG",
+        "actual": "2026-11-30",
+        "status": "PASS",
         "scoring": false,
-        "note": "Severe (13) [week_ending 2026-11-20, valid_through 2026-11-28]; last published 2026-11-27 (session 2026-11-25; today's 2026-11-30 not yet published)"
+        "note": "Severe (13) [week_ending 2026-11-20, valid_through 2026-11-28]; published 2026-11-30 (session 2026-11-27)"
       },
       {
         "input": "barometer",
         "source": "core4/latest.json (public)",
         "expected": "2026-11-30",
-        "actual": "2026-11-27",
-        "status": "FLAG",
+        "actual": "2026-11-30",
+        "status": "PASS",
         "scoring": false,
-        "note": "Falling; last published 2026-11-27 (session 2026-11-25; today's 2026-11-30 not yet published)"
+        "note": "Falling; published 2026-11-30 (session 2026-11-27)"
       },
       {
         "input": "posture",
         "source": "core4/latest.json (public)",
         "expected": "2026-11-30",
-        "actual": "2026-11-27",
-        "status": "FLAG",
+        "actual": "2026-11-30",
+        "status": "PASS",
         "scoring": false,
-        "note": "Defensive; last published 2026-11-27 (session 2026-11-25; today's 2026-11-30 not yet published)"
+        "note": "Defensive; published 2026-11-30 (session 2026-11-27)"
       },
       {
         "input": "positioning check (CORE4 score)",
