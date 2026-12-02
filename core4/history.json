@@ -288,6 +288,42 @@
     "word": "Defensive"
    },
    "unavailable": []
+  },
+  {
+   "as_of": "2026-12-02T17:16:06Z",
+   "report_date": "2026-12-02",
+   "session_date": "2026-12-01",
+   "breadth": {
+    "pct_20d": 54,
+    "pct_50d": 63,
+    "pct_200d": 58,
+    "band": "Healthy",
+    "data_date": "2026-12-01"
+   },
+   "alignment_status": "OK",
+   "stale_after": "STALE when session_date is older than the prior NYSE session before today's date in ET",
+   "weather": {
+    "word": "Severe",
+    "score": 22,
+    "week_ending": "2026-11-27",
+    "valid_through": "2026-12-04"
+   },
+   "season": {
+    "name": "SPRING",
+    "depth": "NARROW",
+    "source_row_label": "FORECAST",
+    "data_month": "2026-10"
+   },
+   "barometer": {
+    "state": "Falling"
+   },
+   "flows": {
+    "label": "WEAK"
+   },
+   "posture": {
+    "word": "Defensive"
+   },
+   "unavailable": []
   }
  ]
 }
