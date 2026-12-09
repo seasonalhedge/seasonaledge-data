@@ -1,14 +1,14 @@
 {
   "schema": "se.core4_public.v3",
-  "as_of": "2026-12-08T19:31:26Z",
-  "report_date": "2026-12-08",
-  "session_date": "2026-12-07",
+  "as_of": "2026-12-09T17:18:48Z",
+  "report_date": "2026-12-09",
+  "session_date": "2026-12-08",
   "breadth": {
-    "pct_20d": 52,
-    "pct_50d": 61,
-    "pct_200d": 58,
-    "band": "Healthy",
-    "data_date": "2026-12-07"
+    "pct_20d": 47,
+    "pct_50d": 58,
+    "pct_200d": 57,
+    "band": "Mixed",
+    "data_date": "2026-12-08"
   },
   "alignment_status": "OK",
   "stale_after": "STALE when session_date is older than the prior NYSE session before today's date in ET",
@@ -28,7 +28,7 @@
     "state": "Falling"
   },
   "flows": {
-    "label": "BROKEN"
+    "label": "WEAK"
   },
   "posture": {
     "word": "Defensive"
