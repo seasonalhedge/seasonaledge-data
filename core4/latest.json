@@ -1,14 +1,14 @@
 {
   "schema": "se.core4_public.v3",
-  "as_of": "2026-12-09T17:18:48Z",
-  "report_date": "2026-12-09",
-  "session_date": "2026-12-08",
+  "as_of": "2026-12-10T17:21:59Z",
+  "report_date": "2026-12-10",
+  "session_date": "2026-12-09",
   "breadth": {
-    "pct_20d": 47,
-    "pct_50d": 58,
+    "pct_20d": 50,
+    "pct_50d": 57,
     "pct_200d": 57,
     "band": "Mixed",
-    "data_date": "2026-12-08"
+    "data_date": "2026-12-09"
   },
   "alignment_status": "OK",
   "stale_after": "STALE when session_date is older than the prior NYSE session before today's date in ET",
