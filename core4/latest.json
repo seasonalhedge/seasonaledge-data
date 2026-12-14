@@ -1,14 +1,14 @@
 {
   "schema": "se.core4_public.v3",
-  "as_of": "2026-12-11T17:16:31Z",
-  "report_date": "2026-12-11",
-  "session_date": "2026-12-10",
+  "as_of": "2026-12-14T17:16:24Z",
+  "report_date": "2026-12-14",
+  "session_date": "2026-12-11",
   "breadth": {
-    "pct_20d": 23,
-    "pct_50d": 41,
-    "pct_200d": 51,
+    "pct_20d": 25,
+    "pct_50d": 40,
+    "pct_200d": 49,
     "band": "Narrow",
-    "data_date": "2026-12-10"
+    "data_date": "2026-12-11"
   },
   "alignment_status": "OK",
   "stale_after": "STALE when session_date is older than the prior NYSE session before today's date in ET",
@@ -38,11 +38,11 @@
     "depth": "NORMAL",
     "source_row_label": "ESTIMATED BRIDGE",
     "data_month": "2026-11",
-    "workbook_sha256": "cc267ffec166540d3e318a2a4e53ff77c1f709d515909e23f69955c272d5d40d"
+    "workbook_sha256": "84c7758e92a3fd116976cd599bce8ba33157e89888345b120b941be0842bf205"
   },
   "source_hashes": {
-    "v5_1_workbook_sha256": "cc267ffec166540d3e318a2a4e53ff77c1f709d515909e23f69955c272d5d40d",
-    "shadow3_receipt_sha256": "dbb539875aa76c9ee04ec18a45693d19dac1b4de4884a1079319d0b95ae9278b"
+    "v5_1_workbook_sha256": "84c7758e92a3fd116976cd599bce8ba33157e89888345b120b941be0842bf205",
+    "shadow3_receipt_sha256": "3797f318c9baa68714b7fe75d5040795ab74b0aa292c49dc16e71f68e497edbc"
   },
   "unavailable": []
 }
