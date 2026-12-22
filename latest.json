@@ -1,102 +1,102 @@
 {
-  "timestamp": "2026-12-21T20:48:57.907232Z",
-  "date": "2026-12-21",
-  "spx_last": 7301.33,
+  "timestamp": "2026-12-22T18:24:05.532675Z",
+  "date": "2026-12-22",
+  "spx_last": 7349.16,
   "gamma": {
-    "spx_spot": 7301.33,
-    "throttle": -6.85,
-    "gex_flip": 7383.04,
+    "spx_spot": 7349.16,
+    "throttle": 1.45,
+    "gex_flip": 7404.38,
     "implied_move_pct": 1.26,
-    "flip_distance_points": -81.71000000000004,
-    "flip_distance_pct": -1.1191111756351244,
-    "flip_distance_implied_moves": -0.8881834727262894
+    "flip_distance_points": -55.220000000000255,
+    "flip_distance_pct": -0.7513783888226716,
+    "flip_distance_implied_moves": -0.5963320546211679
   },
   "gamma_metrics": {
-    "distance_z": 0.2534,
+    "distance_z": 0.4267,
     "distance_ready": true,
-    "velocity_z": 2.2063,
+    "velocity_z": 3.2699,
     "velocity_ready": true,
-    "history_count": 190,
+    "history_count": 191,
     "distance_observation_count": 60,
     "velocity_observation_count": 60,
-    "velocity_5d_z": 1.9862,
-    "velocity_20d_z": 2.4264,
-    "throttle_change_5d": 23.3,
-    "throttle_change_20d": 23.2
+    "velocity_5d_z": 2.6593,
+    "velocity_20d_z": 3.8805,
+    "throttle_change_5d": 34.45,
+    "throttle_change_20d": 50.48
   },
   "core4": {
-    "dealer_positioning": "Negative",
+    "dealer_positioning": "Neutral",
     "institutional_flow": "Bullish",
-    "price_range_bias": "Short",
+    "price_range_bias": "Neutral",
     "risk_stance": "Risk Off",
-    "option_score": 2,
+    "option_score": 3,
     "regime": "NEUTRAL"
   },
   "seasonal_strength": {
-    "value": -6.85,
+    "value": 1.45,
     "definition": "How strongly dealer hedging is suppressing volatility right now.",
-    "interpretation": "weak_suppression"
+    "interpretation": "moderate_suppression"
   },
   "price_threshold": {
-    "level": 7383.04,
+    "level": 7404.38,
     "definition": "The price level above which dealer hedging flips and volatility could expand.",
-    "current_spx": 7301.33,
+    "current_spx": 7349.16,
     "status": "below_threshold"
   },
   "positioning_pulse": {
-    "z_score": -0.8,
+    "z_score": null,
     "definition": "Whether trend-following funds are positioned to buy or sell.",
     "direction": "bearish",
-    "cta_positioning": "short",
-    "cta_level": -22.5,
-    "cta_chg_1m": 23.5,
-    "cta_chg_3m": -64.6,
-    "cta_direction": "rising",
-    "cta_room_to_flip": -22.5,
-    "cta_status": "VERIFIED",
-    "cta_data_date": "2026-12-18",
-    "vts_level": 82.8,
-    "vts_status": "VERIFIED",
-    "vts_data_date": "2026-12-18",
-    "vts_chg_1m": -25.1,
+    "cta_positioning": "neutral",
+    "cta_level": null,
+    "cta_chg_1m": null,
+    "cta_chg_3m": null,
+    "cta_direction": null,
+    "cta_room_to_flip": null,
+    "cta_status": "WAIVED",
+    "cta_data_date": "2026-12-22",
+    "vts_level": null,
+    "vts_status": "STALE",
+    "vts_data_date": "2026-12-22",
+    "vts_chg_1m": -2.6,
     "vts_next_day_check": null,
-    "z_score_status": "FRESH",
-    "spi_data_date": "2026-12-18",
-    "z_score_display": "-0.8",
-    "vts_display": "82.8",
-    "cta_printed_date": "2026-12-18",
-    "cta_session_date": "2026-12-18",
-    "vts_printed_date": "2026-12-18",
-    "spi_printed_date": "2026-12-18",
-    "cta_waived": false
+    "z_score_status": "STALE",
+    "spi_data_date": "2026-12-22",
+    "z_score_display": "STALE (last Dec 22, 0 sessions)",
+    "vts_display": "STALE (last Dec 22, 0 sessions)",
+    "cta_printed_date": "2026-12-22",
+    "cta_session_date": "2026-12-22",
+    "vts_printed_date": "2026-12-22",
+    "spi_printed_date": "2026-12-22",
+    "cta_waived": true
   },
   "seasonal_bands": {
-    "floor": 7004.0,
-    "ceiling": 7294.0,
+    "floor": 7091.0,
+    "ceiling": 7353.0,
     "definition": "The upper and lower price levels where the market is likely to trade.",
-    "band_width_pct": 3.97,
-    "headroom_pct": -0.1
+    "band_width_pct": 3.57,
+    "headroom_pct": 0.05
   },
   "seasonal_catalyst": {
     "definition": "Upcoming economic events that could spike volatility; which direction has the IV edge.",
     "events": [
       {
+        "call_iv": 13.75,
         "date": "2026-12-23",
         "event": "Core PCE Price Index MoM",
+        "expected_move_pct": 0.98,
         "impact": "high",
-        "call_iv": 16.88,
-        "put_iv": 13.63,
-        "expected_move_pct": 1.38,
-        "iv_skew": "calls_favored"
+        "iv_skew": "calls_favored",
+        "put_iv": 12.72
       },
       {
+        "call_iv": 13.75,
         "date": "2026-12-23",
         "event": "GDP Growth Rate QoQ Final",
+        "expected_move_pct": 0.98,
         "impact": "high",
-        "call_iv": 16.88,
-        "put_iv": 13.63,
-        "expected_move_pct": 1.38,
-        "iv_skew": "calls_favored"
+        "iv_skew": "calls_favored",
+        "put_iv": 12.72
       }
     ]
   },
@@ -104,52 +104,52 @@
     "definition": "How many stocks are above their moving averages; signals if the market is healthy or overextended.",
     "pct_above_20d_ma": 42,
     "pct_above_50d_ma": 42,
-    "pct_above_200d_ma": 50,
+    "pct_above_200d_ma": 51,
     "momentum_health": "oversold",
     "deterioration_risk": true,
-    "breadth_score": 44.67,
+    "breadth_score": 45.0,
     "breadth_state": "Mixed",
     "breadth_emoji": "\ud83c\udf17",
-    "breadth_data_date": "2026-12-18",
-    "breadth_label": "\ud83c\udf17 Breadth Mixed \u00b7 42/42/50 \u00b7 2026-12-18",
-    "flows_breadth_check": "damage spreading (weak Flows, breadth narrowing)"
+    "breadth_data_date": "2026-12-21",
+    "breadth_label": "\ud83c\udf17 Breadth Mixed \u00b7 42/42/51 \u00b7 2026-12-21",
+    "flows_breadth_check": null
   },
   "seasonal_momentum": {
     "definition": "Which sectors are leading and which are lagging; where volatility edges are.",
     "leader": "GLD",
-    "leader_upside_pct": 4.0,
+    "leader_upside_pct": 3.97,
     "laggard": "XLK",
-    "laggard_downside_pct": -8.56
+    "laggard_downside_pct": -6.7
   },
   "msr_validation": {
-    "report_date": "2026-12-21",
-    "data_date": "2026-12-18",
-    "header_date": "2026-12-21",
-    "pdf_created_utc": "2026-12-20T18:25:47Z",
-    "spx_public_close": 7301.33,
+    "report_date": "2026-12-22",
+    "data_date": "2026-12-21",
+    "header_date": "2026-12-22",
+    "pdf_created_utc": "2026-12-22T03:50:24Z",
+    "spx_public_close": 7349.16,
     "spx_source": "Yahoo ^GSPC",
     "flags": [],
-    "pdf_sha256": "15d69fde30ad91088aa2b46d839c8909f45b9287b95139a493c21bdef9f9b104",
-    "pdf": "/Users/eg/seasonaledge/MSR/MSR_12.21.pdf",
-    "ai_extract_date": "2026-12-21",
-    "cache": "extractions/15d69fde30ad91088aa2b46d839c8909f45b9287b95139a493c21bdef9f9b104.json",
+    "pdf_sha256": "e58448bac2c4fb12d0a3c758fa02c2fbb3889a1083e7a2940f64d1b800a9a870",
+    "pdf": "/Users/eg/seasonaledge/MSR/MSR_12.22.pdf",
+    "ai_extract_date": "2026-12-22",
+    "cache": "extractions/e58448bac2c4fb12d0a3c758fa02c2fbb3889a1083e7a2940f64d1b800a9a870.json",
     "overrides": {
       "seasonal_tone.pct_above_20d_ma": {
         "value": 42,
-        "raw_close": 42.14,
-        "date": "2026-12-18",
+        "raw_close": 42.34,
+        "date": "2026-12-21",
         "source": "tradingview:INDEX:S5TW"
       },
       "seasonal_tone.pct_above_50d_ma": {
         "value": 42,
         "raw_close": 41.74,
-        "date": "2026-12-18",
+        "date": "2026-12-21",
         "source": "tradingview:INDEX:S5FI"
       },
       "seasonal_tone.pct_above_200d_ma": {
-        "value": 50,
-        "raw_close": 50.09,
-        "date": "2026-12-18",
+        "value": 51,
+        "raw_close": 51.49,
+        "date": "2026-12-21",
         "source": "tradingview:INDEX:S5TH"
       },
       "positioning_pulse.cta_level": {
@@ -157,7 +157,7 @@
         "status": "VERIFIED",
         "reason": null,
         "source": "dashed_line_pixel_v1",
-        "data_date": "2026-12-18",
+        "data_date": "2026-12-22",
         "reads": {
           "read_a_dashed": -22.53,
           "read_b_zoom": -22.53,
@@ -203,18 +203,18 @@
         "note": null
       },
       "positioning_pulse.cta_chg_1m": {
-        "value": 23.5,
+        "value": 24.9,
         "ref": {
-          "report_date": "2026-11-20",
-          "value": -46.0
+          "report_date": "2026-11-23",
+          "value": -47.4
         },
         "source": "cta_history (VERIFIED pixel reads)"
       },
       "positioning_pulse.cta_chg_3m": {
-        "value": -64.6,
+        "value": -66.6,
         "ref": {
-          "report_date": "2026-09-22",
-          "value": 42.1
+          "report_date": "2026-09-23",
+          "value": 44.1
         },
         "source": "cta_history (VERIFIED pixel reads)"
       },
@@ -231,15 +231,15 @@
         "resolved_disagreement": false
       },
       "positioning_pulse.vts_level": {
-        "value": 82.8,
+        "value": 93.5,
         "status": "VERIFIED",
         "reason": null,
         "source": "line_end_pixel_v1",
-        "data_date": "2026-12-18",
+        "data_date": "2026-12-22",
         "reads": {
-          "read_a_native": 82.82,
-          "read_b_zoom": 82.92,
-          "last_col_run_px": 4,
+          "read_a_native": 93.47,
+          "read_b_zoom": 93.61,
+          "last_col_run_px": 9,
           "calibration": {
             "ticks": [
               [
@@ -277,20 +277,20 @@
   "overrides": {
     "seasonal_tone.pct_above_20d_ma": {
       "value": 42,
-      "raw_close": 42.14,
-      "date": "2026-12-18",
+      "raw_close": 42.34,
+      "date": "2026-12-21",
       "source": "tradingview:INDEX:S5TW"
     },
     "seasonal_tone.pct_above_50d_ma": {
       "value": 42,
       "raw_close": 41.74,
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "source": "tradingview:INDEX:S5FI"
     },
     "seasonal_tone.pct_above_200d_ma": {
-      "value": 50,
-      "raw_close": 50.09,
-      "date": "2026-12-18",
+      "value": 51,
+      "raw_close": 51.49,
+      "date": "2026-12-21",
       "source": "tradingview:INDEX:S5TH"
     },
     "positioning_pulse.cta_level": {
@@ -298,7 +298,7 @@
       "status": "VERIFIED",
       "reason": null,
       "source": "dashed_line_pixel_v1",
-      "data_date": "2026-12-18",
+      "data_date": "2026-12-22",
       "reads": {
         "read_a_dashed": -22.53,
         "read_b_zoom": -22.53,
@@ -344,18 +344,18 @@
       "note": null
     },
     "positioning_pulse.cta_chg_1m": {
-      "value": 23.5,
+      "value": 24.9,
       "ref": {
-        "report_date": "2026-11-20",
-        "value": -46.0
+        "report_date": "2026-11-23",
+        "value": -47.4
       },
       "source": "cta_history (VERIFIED pixel reads)"
     },
     "positioning_pulse.cta_chg_3m": {
-      "value": -64.6,
+      "value": -66.6,
       "ref": {
-        "report_date": "2026-09-22",
-        "value": 42.1
+        "report_date": "2026-09-23",
+        "value": 44.1
       },
       "source": "cta_history (VERIFIED pixel reads)"
     },
@@ -372,15 +372,15 @@
       "resolved_disagreement": false
     },
     "positioning_pulse.vts_level": {
-      "value": 82.8,
+      "value": 93.5,
       "status": "VERIFIED",
       "reason": null,
       "source": "line_end_pixel_v1",
-      "data_date": "2026-12-18",
+      "data_date": "2026-12-22",
       "reads": {
-        "read_a_native": 82.82,
-        "read_b_zoom": 82.92,
-        "last_col_run_px": 4,
+        "read_a_native": 93.47,
+        "read_b_zoom": 93.61,
+        "last_col_run_px": 9,
         "calibration": {
           "ticks": [
             [
@@ -417,16 +417,19 @@
   "alignment": {
     "version": 1,
     "rule": "every input = prior NYSE session close of the report date",
-    "report_date": "2026-12-21",
-    "expected_session": "2026-12-18",
-    "evaluated_at_et": "2026-12-21 15:48:57",
+    "report_date": "2026-12-22",
+    "expected_session": "2026-12-21",
+    "evaluated_at_et": "2026-12-22 13:24:05",
     "allow_lag_requested": [],
-    "waivers": [],
+    "waivers": [
+      "CTA"
+    ],
     "status": "OK",
     "summary": {
-      "PASS": 12,
+      "PASS": 10,
+      "WAIVED": 1,
+      "FLAG": 6,
       "INFO": 1,
-      "FLAG": 5,
       "DEFERRED": 1
     },
     "season_source": {
@@ -449,7 +452,7 @@
         "label": "T72",
         "provenance": "P72"
       },
-      "days_past_month_end": 21,
+      "days_past_month_end": 22,
       "stale_limit_days": 75
     },
     "season_governed": {
@@ -462,28 +465,28 @@
     "season_forecast_bridge": null,
     "command_os_receipt": {
       "ok": true,
-      "path": "/var/folders/bz/wtjmt4x54r1_hf19z5g_j1nw0000gn/T/seasonaledge-shadow3.Qy0Oeu/shadow3_weekly.json",
+      "path": "/var/folders/bz/wtjmt4x54r1_hf19z5g_j1nw0000gn/T/seasonaledge-shadow3.lVNmMb/shadow3_weekly.json",
       "schema": "se.command_os.v2.shadow.weekly",
-      "file_sha256": "ef89749a1943a97772778477ac051474974e11f64e25a6ab04b814bdecd70ebc",
-      "payload_sha256": "5d670f3a6d5f27fc7254442e6ed76622caf9e32deff706b17c67f6306c671eda",
-      "bar_close_date": "2026-12-11",
-      "valid_through": "2026-12-18",
+      "file_sha256": "7089f24cca3d6891457834fb92213373182640fa869ce9be7a6d746c8a9928e4",
+      "payload_sha256": "1c9c486def93cb202924e26e908b3fd1f632fcd133938a7b51a048cfed0a41d7",
+      "bar_close_date": "2026-12-18",
+      "valid_through": "2026-12-24",
       "valid_through_source": "following_week_last_session",
       "valid_through_file": null,
-      "composite": 20,
+      "composite": 27,
       "mkt_implied_season": "WINTER",
       "posture": "DEFENSIVE",
       "script_version": "command_os_vnext_SHADOW_v2.3",
-      "status": "FLAG",
-      "stale_reason": "past valid_through 2026-12-18 (report_date 2026-12-21)"
+      "status": "PASS",
+      "stale_reason": null
     },
     "public_core4": {
       "ok": true,
       "url": "https://seasonalhedge.github.io/seasonaledge-data/core4/latest.json",
       "schema": "se.core4_public.v3",
-      "report_date": "2026-12-18",
-      "session_date": "2026-12-17",
-      "as_of": "2026-12-18T18:13:50Z",
+      "report_date": "2026-12-21",
+      "session_date": "2026-12-18",
+      "as_of": "2026-12-21T20:49:07Z",
       "weather": {
         "word": "Severe",
         "score": 20,
@@ -502,8 +505,8 @@
       {
         "input": "report_date",
         "source": "MSR filename/header + Yahoo ^GSPC",
-        "expected": "2026-12-21",
-        "actual": "file 2026-12-21, header 2026-12-21, data 2026-12-18",
+        "expected": "2026-12-22",
+        "actual": "file 2026-12-22, header 2026-12-22, data 2026-12-21",
         "status": "PASS",
         "scoring": true,
         "note": ""
@@ -511,35 +514,35 @@
       {
         "input": "spx_last",
         "source": "MSR (AI) vs Yahoo ^GSPC",
-        "expected": "2026-12-18",
-        "actual": "2026-12-18",
+        "expected": "2026-12-21",
+        "actual": "2026-12-21",
         "status": "PASS",
         "scoring": true,
-        "note": "7301.33 vs public close 7301.33"
+        "note": "7349.16 vs public close 7349.16"
       },
       {
         "input": "gamma_throttle (GVT/Flows)",
         "source": "MSR (AI), dated by the PDF",
-        "expected": "2026-12-18",
-        "actual": "2026-12-18",
+        "expected": "2026-12-21",
+        "actual": "2026-12-21",
         "status": "PASS",
         "scoring": true,
-        "note": "-6.85"
+        "note": "1.45"
       },
       {
         "input": "gex_flip",
         "source": "MSR (AI), dated by the PDF",
-        "expected": "2026-12-18",
-        "actual": "2026-12-18",
+        "expected": "2026-12-21",
+        "actual": "2026-12-21",
         "status": "PASS",
         "scoring": false,
-        "note": "7383.04"
+        "note": "7404.38"
       },
       {
         "input": "implied_move_pct",
         "source": "MSR (AI), dated by the PDF",
-        "expected": "2026-12-18",
-        "actual": "2026-12-18",
+        "expected": "2026-12-21",
+        "actual": "2026-12-21",
         "status": "PASS",
         "scoring": false,
         "note": "1.26"
@@ -547,8 +550,8 @@
       {
         "input": "momentum_health",
         "source": "MSR (AI), dated by the PDF",
-        "expected": "2026-12-18",
-        "actual": "2026-12-18",
+        "expected": "2026-12-21",
+        "actual": "2026-12-21",
         "status": "PASS",
         "scoring": true,
         "note": "oversold"
@@ -556,61 +559,61 @@
       {
         "input": "core4 labels/regime",
         "source": "MSR (AI), dated by the PDF",
-        "expected": "2026-12-18",
-        "actual": "2026-12-18",
+        "expected": "2026-12-21",
+        "actual": "2026-12-21",
         "status": "PASS",
         "scoring": false,
-        "note": "Negative/Bullish/Short/Risk Off"
+        "note": "Neutral/Bullish/Neutral/Risk Off"
       },
       {
         "input": "breadth 20d/50d/200d",
         "source": "TradingView S5TW/S5FI/S5TH",
-        "expected": "2026-12-18",
-        "actual": "2026-12-18",
+        "expected": "2026-12-21",
+        "actual": "2026-12-21",
         "status": "PASS",
         "scoring": true,
-        "note": "42/42/50"
+        "note": "42/42/51"
       },
       {
         "input": "hy_oas",
         "source": "FRED BAMLH0A0HYM2",
-        "expected": "2026-12-18",
-        "actual": "2026-12-18",
+        "expected": "2026-12-21",
+        "actual": "2026-12-21",
         "status": "PASS",
         "scoring": true,
-        "note": "3.65%"
+        "note": "3.57%; https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-11-22; retrieved 2026-12-22T18:23:59.878891+00:00"
       },
       {
         "input": "cta",
         "source": "MSR p4 chart footer",
-        "expected": "2026-12-18",
-        "actual": "2026-12-18",
-        "status": "PASS",
+        "expected": "2026-12-21",
+        "actual": "2026-12-22",
+        "status": "WAIVED",
         "scoring": true,
-        "note": "-22.5 (footer 2026-12-18)"
+        "note": "CTA footer 2026-12-22 maps to session 2026-12-22, not 2026-12-21; daily report-day footer fallback: cta_state Neutral and CTA pilots off for this run"
       },
       {
         "input": "vts",
         "source": "MSR p4 chart footer",
-        "expected": "2026-12-18",
-        "actual": "2026-12-18",
-        "status": "PASS",
+        "expected": "2026-12-21",
+        "actual": "2026-12-22",
+        "status": "FLAG",
         "scoring": false,
-        "note": "82.8bn"
+        "note": "VTS_STALE: STALE (last Dec 22, 0 sessions)"
       },
       {
         "input": "spi",
         "source": "MSR p4 chart footer",
-        "expected": "2026-12-18",
-        "actual": "2026-12-18",
-        "status": "PASS",
+        "expected": "2026-12-21",
+        "actual": "2026-12-22",
+        "status": "FLAG",
         "scoring": false,
-        "note": "z -0.8"
+        "note": "SPI_STALE: STALE (last Dec 22, 0 sessions)"
       },
       {
         "input": "usd_risk",
         "source": "USD Risk-Engine webhook (read in push_msr align gate)",
-        "expected": "2026-12-18",
+        "expected": "2026-12-21",
         "actual": null,
         "status": "INFO",
         "scoring": true,
@@ -623,48 +626,48 @@
         "actual": "2026-11",
         "status": "FLAG",
         "scoring": false,
-        "note": "SEASON_MONTHLY_LAG: SUMMER / NORMAL [ESTIMATED BRIDGE] (Nov 2026 data, row 72, 21 days past month end)"
+        "note": "SEASON_MONTHLY_LAG: SUMMER / NORMAL [ESTIMATED BRIDGE] (Nov 2026 data, row 72, 22 days past month end)"
       },
       {
         "input": "command_os (v2.3 weekly)",
         "source": "shadow3_weekly.json",
-        "expected": "2026-12-18",
-        "actual": "2026-12-11",
-        "status": "FLAG",
+        "expected": "2026-12-21",
+        "actual": "2026-12-18",
+        "status": "PASS",
         "scoring": false,
-        "note": "schema=se.command_os.v2.shadow.weekly; script_version='command_os_vnext_SHADOW_v2.3'; WINTER / DEFENSIVE (composite 20); bar 2026-12-11 valid_through 2026-12-18 (following_week_last_session); payload_sha256=5d670f3a6d5f; file_sha256=ef89749a1943; past valid_through 2026-12-18 (report_date 2026-12-21)"
+        "note": "schema=se.command_os.v2.shadow.weekly; script_version='command_os_vnext_SHADOW_v2.3'; WINTER / DEFENSIVE (composite 27); bar 2026-12-18 valid_through 2026-12-24 (following_week_last_session); payload_sha256=1c9c486def93; file_sha256=7089f24cca3d"
       },
       {
         "input": "weather",
         "source": "core4/latest.json (public)",
-        "expected": "2026-12-21",
-        "actual": "2026-12-18",
+        "expected": "2026-12-22",
+        "actual": "2026-12-21",
         "status": "FLAG",
         "scoring": false,
-        "note": "Severe (20) [week_ending 2026-12-11, valid_through 2026-12-18]; last published 2026-12-18 (session 2026-12-17; today's 2026-12-21 not yet published)"
+        "note": "Severe (20) [week_ending 2026-12-11, valid_through 2026-12-18]; last published 2026-12-21 (session 2026-12-18; today's 2026-12-22 not yet published)"
       },
       {
         "input": "barometer",
         "source": "core4/latest.json (public)",
-        "expected": "2026-12-21",
-        "actual": "2026-12-18",
+        "expected": "2026-12-22",
+        "actual": "2026-12-21",
         "status": "FLAG",
         "scoring": false,
-        "note": "Falling; last published 2026-12-18 (session 2026-12-17; today's 2026-12-21 not yet published)"
+        "note": "Falling; last published 2026-12-21 (session 2026-12-18; today's 2026-12-22 not yet published)"
       },
       {
         "input": "posture",
         "source": "core4/latest.json (public)",
-        "expected": "2026-12-21",
-        "actual": "2026-12-18",
+        "expected": "2026-12-22",
+        "actual": "2026-12-21",
         "status": "FLAG",
         "scoring": false,
-        "note": "Defensive; last published 2026-12-18 (session 2026-12-17; today's 2026-12-21 not yet published)"
+        "note": "Defensive; last published 2026-12-21 (session 2026-12-18; today's 2026-12-22 not yet published)"
       },
       {
         "input": "positioning check (CORE4 score)",
         "source": "CORE4 service report positioning-check-D.md",
-        "expected": "2026-12-21",
+        "expected": "2026-12-22",
         "actual": null,
         "status": "DEFERRED",
         "scoring": false,

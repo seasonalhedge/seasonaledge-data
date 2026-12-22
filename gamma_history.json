@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-21T20:48:57.904623Z",
-  "history_count": 190,
-  "published_count": 190,
+  "updated_at": "2026-12-22T18:24:05.528123Z",
+  "history_count": 191,
+  "published_count": 191,
   "gamma_metrics": {
-    "distance_z": 0.2534,
+    "distance_z": 0.4267,
     "distance_ready": true,
-    "velocity_z": 2.2063,
+    "velocity_z": 3.2699,
     "velocity_ready": true,
-    "history_count": 190,
+    "history_count": 191,
     "distance_observation_count": 60,
     "velocity_observation_count": 60,
-    "velocity_5d_z": 1.9862,
-    "velocity_20d_z": 2.4264,
-    "throttle_change_5d": 23.3,
-    "throttle_change_20d": 23.2
+    "velocity_5d_z": 2.6593,
+    "velocity_20d_z": 3.8805,
+    "throttle_change_5d": 34.45,
+    "throttle_change_20d": 50.48
   },
   "series": [
     {
@@ -1915,6 +1915,16 @@
       "flip_distance_points": -81.71000000000004,
       "flip_distance_pct": -1.1191111756351244,
       "flip_distance_implied_moves": -0.8881834727262894
+    },
+    {
+      "date": "2026-12-22",
+      "spx_spot": 7349.16,
+      "gamma_throttle": 1.45,
+      "gex_flip": 7404.38,
+      "implied_move_pct": 1.26,
+      "flip_distance_points": -55.220000000000255,
+      "flip_distance_pct": -0.7513783888226716,
+      "flip_distance_implied_moves": -0.5963320546211679
     }
   ]
 }
