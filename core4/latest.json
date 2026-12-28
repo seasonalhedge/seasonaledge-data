@@ -1,14 +1,14 @@
 {
   "schema": "se.core4_public.v3",
-  "as_of": "2026-12-24T17:30:51Z",
-  "report_date": "2026-12-24",
-  "session_date": "2026-12-23",
+  "as_of": "2026-12-28T17:17:10Z",
+  "report_date": "2026-12-28",
+  "session_date": "2026-12-24",
   "breadth": {
-    "pct_20d": 50,
-    "pct_50d": 45,
-    "pct_200d": 55,
-    "band": "Mixed",
-    "data_date": "2026-12-23"
+    "pct_20d": 62,
+    "pct_50d": 52,
+    "pct_200d": 58,
+    "band": "Healthy",
+    "data_date": "2026-12-24"
   },
   "alignment_status": "OK",
   "stale_after": "STALE when session_date is older than the prior NYSE session before today's date in ET",
@@ -28,7 +28,7 @@
     "state": "Falling"
   },
   "flows": {
-    "label": "SOFT"
+    "label": "FIRM"
   },
   "posture": {
     "word": "Defensive"
@@ -42,7 +42,7 @@
   },
   "source_hashes": {
     "v5_1_workbook_sha256": "cb07beabdd1f9ff6f38be0ee7edbbdf62995d703830143116712290c5722c814",
-    "shadow3_receipt_sha256": "8e9227dc8eecec9f4a081f24b15e36c3d0e926c1c47f4a8beeae005f72cbb3d7"
+    "shadow3_receipt_sha256": "7bfca6a334b0b5002dc89c656b62e8509ea5b4d7c7c7325d5adb6492b8dbd45e"
   },
   "unavailable": []
 }
