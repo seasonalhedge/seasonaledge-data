@@ -1,13 +1,13 @@
 {
   "meta": {
-    "timestamp": "2026-12-25T12:10:17.597145Z",
+    "timestamp": "2026-12-28T12:10:32.395349Z",
     "regime": {
       "name": "FALL",
       "number": 3,
       "emoji": "🍂",
       "risk_budget": 60,
-      "auto_regime_risk": 43.8,
-      "composite_stress": 40.9,
+      "auto_regime_risk": 45.9,
+      "composite_stress": 41.7,
       "risk_capacity": "SELECTIVE: REDUCED",
       "hedge_mode": "BALANCED"
     },
