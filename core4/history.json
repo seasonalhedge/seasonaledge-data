@@ -1057,6 +1057,53 @@
     "shadow3_receipt_sha256": "7bfca6a334b0b5002dc89c656b62e8509ea5b4d7c7c7325d5adb6492b8dbd45e"
    },
    "unavailable": []
+  },
+  {
+   "as_of": "2026-12-29T17:20:34Z",
+   "report_date": "2026-12-29",
+   "session_date": "2026-12-28",
+   "breadth": {
+    "pct_20d": 66,
+    "pct_50d": 52,
+    "pct_200d": 58,
+    "band": "Healthy",
+    "data_date": "2026-12-28"
+   },
+   "alignment_status": "OK",
+   "stale_after": "STALE when session_date is older than the prior NYSE session before today's date in ET",
+   "weather": {
+    "word": "Stormy",
+    "score": 30,
+    "week_ending": "2026-12-24",
+    "valid_through": "2026-12-31"
+   },
+   "season": {
+    "name": "SUMMER",
+    "depth": "NORMAL",
+    "source_row_label": "ESTIMATED BRIDGE",
+    "data_month": "2026-11"
+   },
+   "barometer": {
+    "state": "Falling"
+   },
+   "flows": {
+    "label": "SOFT"
+   },
+   "posture": {
+    "word": "Defensive"
+   },
+   "season_governed": {
+    "name": "SUMMER",
+    "depth": "NORMAL",
+    "source_row_label": "ESTIMATED BRIDGE",
+    "data_month": "2026-11",
+    "workbook_sha256": "384b3de269d340e0727c5ad407950e55bfb283861e004e1682e7e271f066f468"
+   },
+   "source_hashes": {
+    "v5_1_workbook_sha256": "384b3de269d340e0727c5ad407950e55bfb283861e004e1682e7e271f066f468",
+    "shadow3_receipt_sha256": "fefcd3a573af879dff3d6db2bb45e1084a209fe0dd88545c159a96254159e417"
+   },
+   "unavailable": []
   }
  ]
 }
