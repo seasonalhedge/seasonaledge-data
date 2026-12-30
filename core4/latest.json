@@ -1,14 +1,14 @@
 {
   "schema": "se.core4_public.v3",
-  "as_of": "2026-12-29T17:20:34Z",
-  "report_date": "2026-12-29",
-  "session_date": "2026-12-28",
+  "as_of": "2026-12-30T17:17:14Z",
+  "report_date": "2026-12-30",
+  "session_date": "2026-12-29",
   "breadth": {
-    "pct_20d": 66,
-    "pct_50d": 52,
-    "pct_200d": 58,
+    "pct_20d": 65,
+    "pct_50d": 50,
+    "pct_200d": 57,
     "band": "Healthy",
-    "data_date": "2026-12-28"
+    "data_date": "2026-12-29"
   },
   "alignment_status": "OK",
   "stale_after": "STALE when session_date is older than the prior NYSE session before today's date in ET",
@@ -42,7 +42,7 @@
   },
   "source_hashes": {
     "v5_1_workbook_sha256": "384b3de269d340e0727c5ad407950e55bfb283861e004e1682e7e271f066f468",
-    "shadow3_receipt_sha256": "fefcd3a573af879dff3d6db2bb45e1084a209fe0dd88545c159a96254159e417"
+    "shadow3_receipt_sha256": "7b4f5e87f3ac3b662f4de0c33bebbc9502c5a870b718676a1d0a193f2b3bde61"
   },
   "unavailable": []
 }
