@@ -1,13 +1,13 @@
 {
   "meta": {
-    "timestamp": "2026-12-29T13:17:15.069200Z",
+    "timestamp": "2026-12-30T12:23:46.235881Z",
     "regime": {
       "name": "FALL",
       "number": 3,
       "emoji": "🍂",
       "risk_budget": 60,
-      "auto_regime_risk": 45.4,
-      "composite_stress": 41.1,
+      "auto_regime_risk": 44.2,
+      "composite_stress": 43.7,
       "risk_capacity": "SELECTIVE: REDUCED",
       "hedge_mode": "BALANCED"
     },
@@ -25,138 +25,138 @@
     {
       "rank": 1,
       "name": "Cybersecurity",
-      "leadership": 88.2,
+      "leadership": 88.6,
       "season_compat": 50,
-      "signal": 94.2,
-      "conviction": 77
+      "signal": 95.6,
+      "conviction": 78
     },
     {
       "rank": 2,
-      "name": "Physical Infrastructure",
-      "leadership": 69.5,
-      "season_compat": 70,
-      "signal": 77.9,
+      "name": "Defense",
+      "leadership": 74.2,
+      "season_compat": 60,
+      "signal": 80.6,
       "conviction": 72
     },
     {
       "rank": 3,
-      "name": "Defense",
-      "leadership": 75.1,
-      "season_compat": 60,
-      "signal": 80.3,
-      "conviction": 72
+      "name": "Physical Infrastructure",
+      "leadership": 65.4,
+      "season_compat": 70,
+      "signal": 77.6,
+      "conviction": 71
     },
     {
       "rank": 4,
       "name": "Energy Infrastructure",
-      "leadership": 55.6,
+      "leadership": 56.6,
       "season_compat": 90,
-      "signal": 70.2,
-      "conviction": 72
+      "signal": 60.1,
+      "conviction": 69
     },
     {
       "rank": 5,
-      "name": "Nuclear",
-      "leadership": 43.7,
-      "season_compat": 90,
-      "signal": 54.9,
-      "conviction": 63
+      "name": "Financial Infrastructure",
+      "leadership": 46.0,
+      "season_compat": 60,
+      "signal": 90.8,
+      "conviction": 66
     },
     {
       "rank": 6,
-      "name": "Software",
-      "leadership": 67.6,
-      "season_compat": 40,
-      "signal": 78.6,
+      "name": "Nuclear",
+      "leadership": 42.5,
+      "season_compat": 90,
+      "signal": 54.5,
       "conviction": 62
     },
     {
       "rank": 7,
-      "name": "AI Infrastructure",
-      "leadership": 48.2,
-      "season_compat": 60,
-      "signal": 76.0,
-      "conviction": 61
+      "name": "Software",
+      "leadership": 66.8,
+      "season_compat": 40,
+      "signal": 79.4,
+      "conviction": 62
     },
     {
       "rank": 8,
-      "name": "Financial Infrastructure",
-      "leadership": 51.2,
+      "name": "AI Infrastructure",
+      "leadership": 46.8,
       "season_compat": 60,
-      "signal": 70.2,
-      "conviction": 60
+      "signal": 75.6,
+      "conviction": 61
     },
     {
       "rank": 9,
       "name": "Physical AI",
-      "leadership": 50.4,
+      "leadership": 51.2,
       "season_compat": 60,
-      "signal": 54.7,
+      "signal": 54.4,
       "conviction": 55
     },
     {
       "rank": 10,
       "name": "AI Ecosystem",
-      "leadership": 53.5,
+      "leadership": 53.6,
       "season_compat": 60,
-      "signal": 46.2,
+      "signal": 45.1,
       "conviction": 53
     },
     {
       "rank": 11,
       "name": "Space & Defense",
-      "leadership": 51.8,
+      "leadership": 49.6,
       "season_compat": 60,
-      "signal": 45.7,
+      "signal": 45.6,
       "conviction": 52
     },
     {
       "rank": 12,
-      "name": "Memory",
-      "leadership": 39.4,
-      "season_compat": 70,
-      "signal": 44.8,
-      "conviction": 51
+      "name": "Semiconductors",
+      "leadership": 42.9,
+      "season_compat": 60,
+      "signal": 45.4,
+      "conviction": 49
     },
     {
       "rank": 13,
-      "name": "Data Centers",
-      "leadership": 54.1,
-      "season_compat": 40,
-      "signal": 60.3,
-      "conviction": 51
-    },
-    {
-      "rank": 14,
-      "name": "Semiconductors",
-      "leadership": 42.6,
-      "season_compat": 60,
-      "signal": 46.3,
-      "conviction": 50
-    },
-    {
-      "rank": 15,
-      "name": "Photonics",
-      "leadership": 48.6,
-      "season_compat": 60,
-      "signal": 34.1,
+      "name": "Memory",
+      "leadership": 40.0,
+      "season_compat": 70,
+      "signal": 34.2,
       "conviction": 48
     },
     {
-      "rank": 16,
+      "rank": 14,
       "name": "Precious Metals",
-      "leadership": 27.3,
+      "leadership": 28.6,
       "season_compat": 70,
-      "signal": 45.0,
+      "signal": 43.8,
       "conviction": 47
+    },
+    {
+      "rank": 15,
+      "name": "Data Centers",
+      "leadership": 53.2,
+      "season_compat": 40,
+      "signal": 48.2,
+      "conviction": 47
+    },
+    {
+      "rank": 16,
+      "name": "Photonics",
+      "leadership": 38.9,
+      "season_compat": 60,
+      "signal": 33.7,
+      "conviction": 44
     },
     {
       "rank": 17,
       "name": "Quantum",
-      "leadership": 40.7,
+      "leadership": 30.6,
       "season_compat": 50,
-      "signal": 44.0,
-      "conviction": 45
+      "signal": 45.1,
+      "conviction": 42
     }
   ]
 }
